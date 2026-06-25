@@ -1,0 +1,100 @@
+{
+  "tests": 14,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BitStreamTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "WriteAndReadBits",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 16
+        },
+        {
+          "name": "WriteBitsBoundary",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 43
+        },
+        {
+          "name": "ReadPastEOF",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "name": "HuffmanTreeTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "EmptyFrequencies",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 63
+        },
+        {
+          "name": "SingleSymbolTree",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 70
+        },
+        {
+          "name": "DeterministicTreeStructure",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 90
+        }
+      ]
+    },
+    {
+      "name": "FileManagerTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FormatSize",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 111
+        },
+        {
+          "name": "ChecksumCorrectness",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 117
+        }
+      ]
+    },
+    {
+      "name": "CompDecompTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "EmptyFile",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 145
+        },
+        {
+          "name": "SingleCharacterFile",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 159
+        },
+        {
+          "name": "BinaryAndSpecialCharacters",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 177
+        },
+        {
+          "name": "CorruptedFileDetection",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 201
+        },
+        {
+          "name": "InvalidMagicNumber",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 220
+        },
+        {
+          "name": "OneHundredFuzzingTests",
+          "file": "\/Users\/energeticboy\/Desktop\/file compress\/tests\/tests.cpp",
+          "line": 231
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhuffman_lib.a CMakeFiles/huffman_lib.dir/src/BitWriter.cpp.o CMakeFiles/huffman_lib.dir/src/BitReader.cpp.o CMakeFiles/huffman_lib.dir/src/FileManager.cpp.o CMakeFiles/huffman_lib.dir/src/HuffmanTree.cpp.o CMakeFiles/huffman_lib.dir/src/Compressor.cpp.o CMakeFiles/huffman_lib.dir/src/Decompressor.cpp.o
+/usr/bin/ranlib libhuffman_lib.a
